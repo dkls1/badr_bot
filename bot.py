@@ -70,15 +70,29 @@ def key(url):
     return f"{host}/{path}" + (f"?{p.query}" if p.query else "")
 
 
-def search(cfg, seen):
+def next_companies(cfg, state):
+    """يختار بضع شركات كل مرة بالتناوب حتى تكتمل القائمة ثم يعيدها."""
+    names = cfg.get("companies", [])
+    n = min(cfg.get("companies_per_run", 3), len(names))
+    if not n:
+        return []
+    start = state.get("company_index", 0) % len(names)
+    state["company_index"] = (start + n) % len(names)
+    return [names[(start + i) % len(names)] for i in range(n)]
+
+
+def search(cfg, seen, companies=()):
     spec = cfg["specialty"].strip()
-    jobs = [(q, None) for q in cfg["city_queries"]] + [(q, cfg["sites"]) for q in cfg["site_queries"]]
+    month = cfg["time_range"]
+    jobs = [(f"{c} التدريب التعاوني COOP {cfg['city']}", None, "year") for c in companies]
     if spec:
-        jobs.append((f"التدريب التعاوني {spec} {cfg['city']}", None))
+        jobs.append((f"التدريب التعاوني {spec} {cfg['city']}", None, month))
+    jobs += [(q, None, month) for q in cfg["city_queries"]]
+    jobs += [(q, cfg["sites"], month) for q in cfg["site_queries"]]
     pages, errors = {}, []
-    for query, sites in jobs:
+    for query, sites, period in jobs:
         body = {"query": query, "search_depth": "basic", "max_results": 10,
-                "time_range": cfg["time_range"], "include_raw_content": True}
+                "time_range": period, "include_raw_content": True}
         if sites:
             body["include_domains"] = sites
         try:
@@ -109,8 +123,8 @@ PROMPT = """أنت تفرز صفحات ويب لطالب يبحث عن فرصة 
 keep = true فقط إذا تحققت كلها:
 - الصفحة إعلان محدد عن تدريب تعاوني أو تدريب طلابي لجهة بعينها، وليست قائمة عامة أو مقالًا أو خبرًا.
 - التدريب في {city} أو ضمن مدن منها {city} (city_status = yes)، أو لم تذكر الصفحة المدينة (city_status = unknown). إن ذُكرت مدن أخرى فقط فهي false.
-- التقديم لم ينته، ولا يبدو الإعلان قديمًا.
-- يناسب تخصص الطالب، أو مفتوح لكل التخصصات.
+- التقديم لم ينته، ويوجد ما يدل على أن الإعلان حديث أو لفصل قادم. الإعلان القديم أو مجهول التاريخ تمامًا false.
+- يناسب تخصص الطالب أو تخصصًا قريبًا منه، أو مفتوح لكل التخصصات، أو لم تُذكر فيه التخصصات.
 - ليست مكررة لفرصة أُرسلت سابقًا (القائمة أدناه). وإن تكررت الفرصة في عدة صفحات فاختر واحدة فقط.
 
 majors: التخصصات باختصار. note: أهم شرط أو مدة التدريب في جملة قصيرة. لا تخترع معلومة: اترك الحقل فارغًا إن لم تُذكر، وdeadline = null.
@@ -178,6 +192,30 @@ def message(row, page, city):
     return "\n".join(lines)
 
 
+def remind(state, today, days):
+    """تذكير واحد لكل فرصة قبل إغلاق التقديم."""
+    if "deadlines" not in state:  # فرص أُرسلت قبل إضافة التذكير
+        old = [x.rsplit(" | ", 1) for x in state["sent"] if " | " in x]
+        state["deadlines"] = [{"company": c, "deadline": d, "url": ""} for c, d in old if parse_date(d)]
+    keep = []
+    for item in state["deadlines"]:
+        left = (parse_date(item["deadline"]) - today).days
+        if left < 0:
+            continue
+        if left <= days and not item.get("reminded"):
+            when = {0: "اليوم", 1: "غدًا"}.get(left, f"بعد {left} أيام" if left > 2 else "بعد يومين")
+            text = f"⏳ <b>تذكير:</b> ينتهي التقديم {when} ({item['deadline']})\n🏢 {html.escape(item['company'])}"
+            if item["url"]:
+                text += f'\n🔗 <a href="{html.escape(item["url"])}">افتح الإعلان</a>'
+            try:
+                send(text)
+                item["reminded"] = True
+            except ApiError as e:
+                print(e)
+        keep.append(item)
+    state["deadlines"] = keep
+
+
 def main():
     if not os.environ.get("TELEGRAM_BOT_TOKEN"):
         sys.exit("المفتاح TELEGRAM_BOT_TOKEN غير موجود في Secrets.")
@@ -194,7 +232,8 @@ def main():
     today = datetime.now(RIYADH).date()
     count = 0
     try:
-        pages = search(cfg, set(state["urls"]))
+        remind(state, today, cfg.get("remind_days", 2))
+        pages = search(cfg, set(state["urls"]), next_companies(cfg, state))
         rows = classify(cfg, pages, state["sent"], today) if pages else {}
         for i, page in enumerate(pages):
             row = rows.get(i)
@@ -206,7 +245,12 @@ def main():
                     continue  # الباقي في التشغيلة القادمة
                 send(message(row, page, cfg["city"]))
                 count += 1
-                state["sent"].append(f"{row.get('company') or page['title']} | {deadline or ''}")
+                name = str(row.get("company") or page["title"])
+                state["sent"].append(f"{name} | {deadline or ''}")
+                if deadline:
+                    state["deadlines"].append({
+                        "company": name, "deadline": deadline.isoformat(), "url": page["url"],
+                        "reminded": (deadline - today).days <= cfg.get("remind_days", 2)})
                 time.sleep(1)
             state["urls"].append(key(page["url"]))
         print(f"صفحات جديدة: {len(pages)}، أُرسل: {count}")
