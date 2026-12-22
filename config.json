@@ -1,0 +1,18 @@
+{
+  "city": "جدة",
+  "specialty": "",
+  "city_queries": [
+    "التدريب التعاوني جدة التقديم متاح",
+    "برنامج التدريب التعاوني 2027 جدة",
+    "شركة تعلن التدريب التعاوني لطلاب الجامعات جدة",
+    "COOP training program Jeddah 2027",
+    "cooperative training students Jeddah apply"
+  ],
+  "site_queries": [
+    "برنامج التدريب التعاوني جدة",
+    "التدريب التعاوني 2027 طلاب وطالبات"
+  ],
+  "sites": ["ewdifh.com", "wdeftksa.com", "jobzaty.com"],
+  "time_range": "month",
+  "max_messages_per_run": 10
+}
