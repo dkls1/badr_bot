@@ -86,7 +86,32 @@
   "masarekjobs.com/6521",
   "opportunitiesfeed.com/2026/12/01/pwc-assurance-internship",
   "sa.linkedin.com/jobs/view/coop-intern-january-2027-at-confidential-4489480990",
-  "indeed.com/q-cybersecurity-summer-2027-corporate-internship-jobs.html"
+  "indeed.com/q-cybersecurity-summer-2027-corporate-internship-jobs.html",
+  "tawzefak.com/الشركة-السعودية-للخدمات-الأرضية-تعلن-11",
+  "ewdifh.com/jobs/85064",
+  "wdeftksa.com/sa/jobs/100564",
+  "wadhaef-sa.com/365069.html",
+  "saudijobs.app/jobs/9555",
+  "souq-alwazaif.com/jobs-al-nahdi-medical-in-saudi-arabia",
+  "mansbkjobs.com/jobs/view/5wtm0ghb-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%AF%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D9%81%D8%AA%D8%AD-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%81%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88",
+  "wdeftksa.com/sa/jobs/100129",
+  "tvtc-abr20k.com/%F0%9F%94%B4-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%AF%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85",
+  "sorteb.com/jobs/%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%AF%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D9%81%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88-fdc222b7",
+  "sabbar.com/blog/nahdi-jobs-for-students",
+  "ewdifh.com/jobs/85443",
+  "nextwaysa.com/?p=22633",
+  "khutaa.com/blog/jeddah-job-fair-2026",
+  "sa.investing.com/equities/savola-group-company-profile",
+  "wazaif.news/4185",
+  "jobzaty.com/blog/gosi-coop-2027-3691",
+  "energy.gov.sa/ar/mediacenter/news/Pages/training-programs-with-the-national-academy-of-information-technology.aspx",
+  "careers.pwc.com/job/Riyadh-Tax-COOP-Programme-2027-KSA-Riya/1455540733",
+  "siemens.com/en-us/company/siemens-software-student-talent-programs",
+  "tiktok.com/@uzi_justlivingg/video/7719892568128949537",
+  "careers.dxc.com/",
+  "hitachienergy.com/us/en/careers/open-jobs",
+  "madaric.site/programs/mim-cooperative-training",
+  "saudiemp.com/en/job/8147-waqaa-center-opens-cooperative-training-for-male-and-female"
  ],
  "sent": [
   "الشركة السعودية للخدمات الأرضية (SGS) | 2026-12-30",
@@ -110,9 +135,10 @@
   "شركة بوبا العربية للتأمين التعاوني | ",
   "مجموعة روشن | 2026-12-25",
   "شركة كوكاكولا السعودية لتعبئة المرطبات | ",
-  "PwC Middle East | "
+  "PwC Middle East | ",
+  "شركة النهدي الطبية | 2026-12-27"
  ],
- "last_run": "2026-12-24T16:41+03:00",
+ "last_run": "2026-12-25T00:57+03:00",
  "deadlines": [
   {
    "company": "الشركة السعودية للخدمات الأرضية (SGS)",
@@ -134,7 +160,13 @@
    "deadline": "2026-12-25",
    "url": "https://www.jobzaty.com/blog/roshn-coop-2027-3737",
    "reminded": true
+  },
+  {
+   "company": "شركة النهدي الطبية",
+   "deadline": "2026-12-27",
+   "url": "https://saudijobs.app/jobs/9555",
+   "reminded": true
   }
  ],
- "company_index": 9
+ "company_index": 12
 }
