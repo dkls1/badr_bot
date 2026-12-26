@@ -161,7 +161,32 @@
   "ewdifh.com/jobs/86347",
   "ewdifh.com/jobs/86357",
   "wdeftksa.com/sa/jobs/101124",
-  "ewdifh.com/jobs/86402"
+  "ewdifh.com/jobs/86402",
+  "nextwaysa.com/?p=22655",
+  "taqdimat.blog/job-071302",
+  "wadhefa.com/news/20466",
+  "wdeftksa.com/sa/jobs/18212",
+  "x.com/MjeedM1/status/2045750173888909426",
+  "wdeftksa.com/sa/jobs/19712",
+  "kau.edu.sa/faculty/ar/economics-administration/page/cooperative-training-program",
+  "instagram.com/p/DhLlvNFNZHq",
+  "ewdifh.com/jobs/86247",
+  "tawzefak.com/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A-2",
+  "tvtc-abr20k.com/%F0%9F%94%B4-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D9%82-2",
+  "tawzefak.com/%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D9%84%D9%83-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2-%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A",
+  "sabbar.com/blog/stc-jobs-for-students",
+  "grokipedia.com/page/stc_group",
+  "tiktok.com/discover/%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-stc-2024",
+  "job.trip24hr.com/5750",
+  "nextwaysa.com/?p=22435",
+  "instagram.com/reel/DhAxLOjnBsZ",
+  "sauditrainers.sa/blog/cybersecurity-trainer",
+  "careers-ksa.com/jobs/city/riyadh/education",
+  "simplify.jobs/blog/cybersecurity-internships-for-undergraduates",
+  "hirastra.com/jobs/cigna-cybersecurity-intern",
+  "mt.gov.sa/eservices/cooperative-training-program",
+  "ae.linkedin.com/posts/yasser-alyami-b0b110b7_%D9%81%D8%B1%D8%B5%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-activity-7533759953799606272-Ypou",
+  "ewdifh.com/jobs/86356"
  ],
  "sent": [
   "الشركة السعودية للخدمات الأرضية (SGS) | 2026-12-30",
@@ -192,9 +217,11 @@
   "شركة بنده للتجزئة | ",
   "شركة بنده للتجزئة | ",
   "Saudia Technic | ",
-  "Mastercard | "
+  "Mastercard | ",
+  "شركة سدافكو | ",
+  "الهيئة السعودية للمقيّمين المعتمدين (تقييم) | 2026-12-30"
  ],
- "last_run": "2026-12-26T00:56+03:00",
+ "last_run": "2026-12-26T15:54+03:00",
  "deadlines": [
   {
    "company": "الشركة السعودية للخدمات الأرضية (SGS)",
@@ -216,7 +243,13 @@
    "deadline": "2026-12-27",
    "url": "https://saudijobs.app/jobs/9555",
    "reminded": true
+  },
+  {
+   "company": "الهيئة السعودية للمقيّمين المعتمدين (تقييم)",
+   "deadline": "2026-12-30",
+   "url": "https://www.ewdifh.com/jobs/86356",
+   "reminded": false
   }
  ],
- "company_index": 18
+ "company_index": 21
 }
