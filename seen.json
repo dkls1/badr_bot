@@ -213,7 +213,24 @@
   "wdeftksa.com/sa/jobs/101321",
   "wdeftksa.com/sa/jobs/101125",
   "wdeftksa.com/sa/jobs/101210",
-  "wdeftksa.com/sa/jobs/101224"
+  "wdeftksa.com/sa/jobs/101224",
+  "cc.com.sa/cooperative-training",
+  "tavily.com/knowledge/company/e9OfPddsVh0M",
+  "wazafna.com/blog/wazaef-sgs-saudi-2026",
+  "saudup.com/job/sgs-coop-program-2026-jeddah",
+  "instagram.com/p/DW4IBXiiGeq?hl=en",
+  "mansbkjobs.com/jobs/view/5of9zsnh-coop-training-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A?lang=en",
+  "saudiemp.com/job/8670-%D8%A8%D9%8A-%D8%AF%D8%A8%D9%84%D9%8A%D9%88-%D8%B3%D9%8A-pwc-%D8%AA%D9%81%D8%AA%D8%AD-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%B6%D8%B1%D8%A7%D8%A6%D8%A8",
+  "facebook.com/wazziffa/posts/%D8%A3%D8%B9%D9%84%D9%86%D8%AA-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D9%87%D8%AF%D9%8A-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A%D8%A9-%D8%B9%D9%86-%D8%AA%D9%88%D9%81%D8%B1-%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%B4%D8%A7%D8%BA%D8%B1%D8%A9-%D9%88%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-2027-%D9%84%D9%84%D8%B1%D8%AC%D8%A7/2106101874114761",
+  "careers.t-mobile.com/summer-2027-csoc-internship/job/A29F584451D61086A37D5F6949C526FB",
+  "petra.gov.jo/boends/index.php/en/news/zarqa-university-partakes-in-meta-geds-exhibition-in-jeddah",
+  "skillveta.com/gcc-jobs/uae/pg-finance-internship-job-dubai",
+  "jobzaty.com/job/senior-it-support-bawani-34670",
+  "ewdifh.com/jobs/86481",
+  "jobzaty.com/job/sirar-senior-cybersecurity-architect-34706",
+  "jobzaty.com/blog/haramain-coop-3713",
+  "jobzaty.com/job/cyberani-jobs-34704",
+  "jobzaty.com/job/ncgr-careers-jobs-34748"
  ],
  "sent": [
   "الشركة السعودية للخدمات الأرضية (SGS) | 2026-12-30",
@@ -249,14 +266,16 @@
   "الهيئة السعودية للمقيّمين المعتمدين (تقييم) | 2026-12-30",
   "الشركة الوطنية للإسكان (NHC) | ",
   "شركة اتحاد اتصالات (موبايلي) | ",
-  "وزارة السياحة | "
+  "وزارة السياحة | ",
+  "T-Mobile | "
  ],
- "last_run": "2026-12-27T16:04+03:00",
+ "last_run": "2026-12-28T00:26+03:00",
  "deadlines": [
   {
    "company": "الشركة السعودية للخدمات الأرضية (SGS)",
    "deadline": "2026-12-30",
-   "url": ""
+   "url": "",
+   "reminded": true
   },
   {
    "company": "الشركة السعودية لمنتجات الألبان والأغذية (سدافكو)",
@@ -269,17 +288,11 @@
    "url": ""
   },
   {
-   "company": "شركة النهدي الطبية",
-   "deadline": "2026-12-27",
-   "url": "https://saudijobs.app/jobs/9555",
-   "reminded": true
-  },
-  {
    "company": "الهيئة السعودية للمقيّمين المعتمدين (تقييم)",
    "deadline": "2026-12-30",
    "url": "https://www.ewdifh.com/jobs/86356",
-   "reminded": false
+   "reminded": true
   }
  ],
- "company_index": 1
+ "company_index": 4
 }
