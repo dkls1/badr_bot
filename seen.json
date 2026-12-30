@@ -281,7 +281,14 @@
   "english.ajel.sa/saudi-arabia/b8n00bdla",
   "ewdifh.com/jobs/86502",
   "jobzaty.com/blog/bog-khabeer-coop-2027-3762",
-  "jobzaty.com/blog/fa-capital-market-gdp-3728"
+  "jobzaty.com/blog/fa-capital-market-gdp-3728",
+  "ewdifh.com/jobs/84965",
+  "labeeb.ae/ar/saudi-graduate-programmes-ar",
+  "ajeljobs.news/%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%B1%D9%88%D8%B4%D9%86-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7",
+  "dev.to/cyberjobscc/240-open-2027-cybersecurity-internships-new-grad-entry-level-security-jobs-on-github-updated-2g36",
+  "arabic.arabianbusiness.com/arab-world-news/saudi-arabia-news/%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AA%D8%AE%D8%B1%D8%AC-%D9%81%D8%B1%D8%B5-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D9%8A%D9%86-%D9%81",
+  "medium.com/@gourmadhab94/using-customer-and-sales-data-to-improve-retail-decisions-in-jeddah-e9ba6f20b018",
+  "wdeftksa.com/"
  ],
  "sent": [
   "الشركة السعودية للخدمات الأرضية (SGS) | 2026-12-30",
@@ -333,14 +340,8 @@
   "غير محدد | ",
   "ديوان المظالم | 2027-01-03"
  ],
- "last_run": "2026-12-30T17:01+03:00",
+ "last_run": "2026-12-31T01:44+03:00",
  "deadlines": [
-  {
-   "company": "الشركة السعودية للخدمات الأرضية (SGS)",
-   "deadline": "2026-12-30",
-   "url": "",
-   "reminded": true
-  },
   {
    "company": "الشركة السعودية لمنتجات الألبان والأغذية (سدافكو)",
    "deadline": "2027-01-15",
@@ -350,12 +351,6 @@
    "company": "شركة كاتريون (CATRION)",
    "deadline": "2026-12-31",
    "url": "",
-   "reminded": true
-  },
-  {
-   "company": "الهيئة السعودية للمقيّمين المعتمدين (تقييم)",
-   "deadline": "2026-12-30",
-   "url": "https://www.ewdifh.com/jobs/86356",
    "reminded": true
   },
   {
@@ -383,5 +378,5 @@
    "reminded": false
   }
  ],
- "company_index": 19
+ "company_index": 22
 }
